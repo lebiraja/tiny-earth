@@ -1,0 +1,32 @@
+# group  owner/repo
+closest 1homsi/thehumanbox
+closest theredhacker0345/nafs-ai
+closest naveen8875/freewill
+closest Avirajengg/AI-Human-civilization-
+closest Mirzabaig313/EMERGENCE
+closest jovfranca/Teruno
+gpu-ecosystem luchris429/JaxLife
+gpu-ecosystem aaronwalsman/dirt
+gpu-ecosystem aaronwalsman/mechagogue
+gpu-ecosystem aaronwalsman/splendor-render
+gpu-ecosystem jbejjani2022/ecological-emergent-behavior
+gpu-ecosystem flowersteam/EcoEvoJax
+gpu-ecosystem oist/emevo
+gpu-ecosystem chrxh/alien
+classic-alife polyworld/polyworld
+classic-alife barbalet/apesdk
+classic-alife davidrmiller/biosim4
+classic-alife MarcoZorn/primordial
+classic-alife ctadros1/The-Genesis-Engine
+classic-alife dominikvytisk/life-simulation
+survival-world MichaelTMatthews/Craftax
+survival-world BaselOmari/MA-Craftax
+survival-world Infatoshi/craftax.cu
+survival-world danijar/crafter
+survival-world minqi/wordcraft
+survival-world NeuralMMO/environment
+brains-learning FLAIROx/cultural-accumulation
+# EMI-Group/tensorneat is gone from GitHub and PyPI (404 on 2026-12-11); paper only: arXiv 2504.08339
+brains-learning RobertTLange/evosax
+brains-learning erwanplantec/LNDP
+brains-learning enajx/HebbianMetaLearning

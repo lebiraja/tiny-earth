@@ -1,0 +1,3 @@
+# Other people's code and papers: rebuild with sources/fetch.sh and papers/fetch.sh
+sources/*/
+papers/*.pdf
