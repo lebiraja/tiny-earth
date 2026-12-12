@@ -1,0 +1,33 @@
+services:
+  earth:
+    build: .
+    image: tiny-earth
+    gpus: all
+    ports:
+      - "127.0.0.1:8102:8000"
+    volumes:
+      - ./tinyearth:/app/tinyearth:ro
+      - ./tests:/app/tests:ro
+      - ./runs:/app/runs
+      - ./docs:/app/docs
+      - jax-cache:/cache
+    restart: unless-stopped
+
+  # Live reload while working on the page: docker compose --profile dev up web, then port 5173.
+  web:
+    profiles: [dev]
+    image: node:24-slim
+    working_dir: /web
+    command: sh -c "npm install && npm run dev"
+    environment:
+      EARTH_URL: http://earth:8000
+    ports:
+      - "127.0.0.1:5173:5173"
+    volumes:
+      - ./web:/web
+    depends_on:
+      earth:
+        condition: service_healthy
+
+volumes:
+  jax-cache:

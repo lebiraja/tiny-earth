@@ -1,0 +1,7 @@
+.git
+sources
+papers
+runs
+**/node_modules
+web/dist
+**/__pycache__
