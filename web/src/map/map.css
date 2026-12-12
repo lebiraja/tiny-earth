@@ -1,0 +1,112 @@
+.world-map {
+  position: absolute;
+  inset: 0;
+  background: var(--paper);
+}
+
+.world-map-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+
+.world-map-canvas:active { cursor: grabbing; }
+
+.world-map-canvas:focus-visible {
+  outline: 2px solid var(--rust);
+  outline-offset: -4px;
+}
+
+.world-map-missing {
+  max-width: 40ch;
+  margin: var(--s7) auto;
+  padding: var(--s4);
+  color: var(--ink-2);
+  font: var(--t-body) / 1.5 var(--font);
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.map-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+}
+
+.map-button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  color: var(--ink);
+  font: 500 var(--t-small) / 1 var(--font);
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background-color var(--quick) var(--ease), color var(--quick) var(--ease);
+}
+
+.map-button:hover:not(:disabled) { background: var(--paper); }
+.map-button:focus-visible { outline: 2px solid var(--rust); outline-offset: 2px; }
+.map-button:disabled { color: var(--ink-3); cursor: default; opacity: 0.6; }
+.map-button[aria-pressed="true"] { color: var(--rust-ink); border-color: var(--rust); }
+.map-button .icon { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.map-button-text { margin-top: var(--s2); font-variant-numeric: tabular-nums; }
+
+.map-legend {
+  padding: var(--s2) var(--s3);
+  color: var(--ink-2);
+  font: var(--t-small) / 1.4 var(--font);
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.map-legend summary {
+  min-height: 24px;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.map-legend summary:focus-visible { outline: 2px solid var(--rust); outline-offset: 2px; }
+
+.map-legend ul {
+  display: grid;
+  gap: var(--s1);
+  margin: var(--s2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.map-legend li {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+}
+
+.map-legend-mark {
+  width: 12px;
+  height: 12px;
+  flex: none;
+}
+
+.map-legend-mark.dot {
+  background: currentColor;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+}
+
+.map-legend-mark.ring {
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+
+.map-legend-mark.swatch {
+  background: currentColor;
+  border-radius: 3px;
+}

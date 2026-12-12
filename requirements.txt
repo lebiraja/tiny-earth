@@ -1,0 +1,8 @@
+jax[cuda13]==0.12.1
+chex==0.1.92
+numpy==2.5.5
+fastapi==0.167.0
+uvicorn[standard]==0.56.0
+nvidia-ml-py==13.620.70
+pytest==9.2.0
+httpx==0.29.0

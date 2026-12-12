@@ -1,3 +1,14 @@
 # Other people's code and papers: rebuild with sources/fetch.sh and papers/fetch.sh
 sources/*/
 papers/*.pdf
+runs/
+node_modules/
+web/dist/
+__pycache__/
+*.pyc
+web/test-results/
+web/playwright-report/
+# 3D assets stay local. Only the manifest, credits and web/assets/fetch.sh are kept in git.
+web/public/assets/*
+!web/public/assets/manifest.json
+!web/public/assets/CREDITS.md

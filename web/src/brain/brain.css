@@ -1,0 +1,33 @@
+.brain { display: grid; gap: var(--s3); }
+.brain-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); }
+.brain-controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); }
+
+.figure { position: relative; touch-action: none; }
+.figure-layer { position: absolute; inset: 0; width: 100%; height: 100%; }
+.figure-label {
+  position: absolute; transform: translateY(-50%);
+  font-size: var(--t-small); line-height: 1; color: var(--ink-2); white-space: nowrap; pointer-events: none;
+}
+.figure-label.heading { color: var(--ink); font-weight: 700; }
+.figure-neuron {
+  position: absolute; width: 20px; height: 20px; margin: -10px 0 0 -10px; padding: 0;
+  border: 0; border-radius: 50%; background: transparent; cursor: pointer;
+}
+.figure-read { display: grid; gap: var(--s1); min-height: 40px; margin-top: var(--s2); }
+
+.explain { display: grid; gap: var(--s2); padding: var(--s3) var(--s4); background: var(--paper); border-radius: var(--radius); }
+.explain-head { display: flex; align-items: center; justify-content: space-between; }
+.explain li + li { margin-top: var(--s1); }
+
+.brain-large {
+  width: calc(100vw - 2 * var(--s5)); max-width: 1600px; max-height: calc(100vh - 2 * var(--s5));
+  padding: var(--s5); border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--sheet); color: var(--ink);
+}
+.brain-large::backdrop { background: var(--ink); opacity: 0.4; }
+.brain-large > * + * { margin-top: var(--s3); }
+.brain-large-head { display: flex; align-items: center; justify-content: space-between; }
+
+@media (max-width: 760px) {
+  .brain-large { width: 100vw; max-width: none; height: 100vh; max-height: none; margin: 0; padding: var(--s4); border: 0; border-radius: 0; }
+}

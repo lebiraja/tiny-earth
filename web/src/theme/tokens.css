@@ -1,0 +1,30 @@
+/* A naturalist's field map. Cool sage paper, dark green ink, one rust accent for "you are here".
+   The map carries the colour. Panels stay quiet. */
+:root {
+  --paper: #e3e7db;
+  --sheet: #eef1e8;
+  --sunk: #d5dbcb;
+  --line: #b4bda8;
+  --ink: #1f2a24;
+  --ink-2: #4c5a50;
+  --ink-3: #64705f;
+
+  --rust: #a4432a;          /* selection, active control */
+  --rust-ink: #8a3520;
+  --grazer: #8a6420;
+  --predator: #5b4a78;
+  --human: #a4432a;
+  --water: #2f6f8f;
+  --leaf: #4d7a3a;
+  --for: #2f6f8f;           /* positive weight, excites */
+  --against: #b0512f;       /* negative weight, quiets */
+
+  --font: "Alegreya Sans", "Noto Sans", system-ui, sans-serif;
+  --name: "Alegreya", Georgia, serif;         /* only for names of creatures and worlds */
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px;
+  --t-small: 13px; --t-body: 15px; --t-lead: 18px; --t-title: 24px;
+  --radius: 6px;
+  --quick: 140ms; --ease: cubic-bezier(.2, .7, .2, 1);
+  color-scheme: light;
+}
